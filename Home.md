@@ -1,13 +1,22 @@
 # *Welcome to the WxCapture wiki!*
-
+---
 # Overview:
+## What is Weather Satellite receiving?
+There are thousands of satellites currently in orbit, with many satellites passing in the sky overhead at any given moment.
+You can receive some of them yourself with a cheap SDR and antenna, and with weather satellites, you can receive beautiful images of the Earth as seen from space taken by satellites in orbit, decoded in near real-time.
+
+## What does WxCapture do?
+WxCapture is an automated solution that:
+- Automatically records passes
+- Processes them and stores them
+- Transfers them over to a server
+- Updates a server webpage to include them
+
 ## Preview
 To see a preview of the site here, check out [https://wxcapture.github.io/wxcapture/server-website/wxcapture/index.html](https://wxcapture.github.io/wxcapture/server-website/wxcapture/index.html)
 <!-- You can see our website (with all the data) at [INTRANET] -->
 
-## What is Weather Satellite receiving?
-There are thousands of satellites currently in orbit, with many satellites passing in the sky overhead at any given moment.
-You can receive some of them yourself with a cheap SDR and antenna, and with weather satellites, you can receive beautiful images of the Earth as seen from space taken by satellites in orbit, decoded in near real-time.
+# Technical information
 
 ## Installation
 This is currently a manual process, with the instructions for installing the pi and server code currently being documented in the following spreadsheet:
