@@ -21,7 +21,9 @@ In time an installer will be created...
 - Captures page (```captures.html```) comes from ```move_modal.py```
 - Status page (```satellitestatus.html```) comes from ```satellite_status.py```
 
-# About this project 
-This repository is a joint project between Mike (KiwiinNZ) and Albert (Technobird22). We are looking to turn this into an open-source solution so that anyone can set up their own automatic decoding station. This site is currently under very active development, so you will often notice changes to it.
+---
+
+## About this project 
+WxCapture is a joint project between Mike (KiwiinNZ) and Albert (Technobird22). We are looking to turn this into an open-source solution so that anyone can set up their own automatic decoding station. This site is currently under very active development, so you will often notice changes to it.
 
 Please report any bugs to [wxcapture@gmail.com](mailto: wxcapture@gmail.com) or submit an issue on Github.
